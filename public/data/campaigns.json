@@ -1,0 +1,37 @@
+[
+  {
+    "id": "c1",
+    "name": "Flood shelter kits",
+    "goal": 500000,
+    "raised": 310000,
+    "desc": "Tents, blankets and hygiene kits for displaced families."
+  },
+  {
+    "id": "c2",
+    "name": "Clean drinking water",
+    "goal": 200000,
+    "raised": 148000,
+    "desc": "Purification tablets and tube-well repair."
+  },
+  {
+    "id": "c3",
+    "name": "Cyclone medical camps",
+    "goal": 350000,
+    "raised": 90000,
+    "desc": "Medicine, first-aid supplies and mobile clinics."
+  },
+  {
+    "id": "c4",
+    "name": "Dry food packets",
+    "goal": 250000,
+    "raised": 175000,
+    "desc": "Rice, lentils, oil and salt for one week per family."
+  },
+  {
+    "id": "c5",
+    "name": "School and book recovery",
+    "goal": 150000,
+    "raised": 32000,
+    "desc": "Replacing books and supplies lost in floods."
+  }
+]

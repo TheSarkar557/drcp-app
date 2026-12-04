@@ -1,0 +1,58 @@
+[
+  {
+    "id": "a1",
+    "name": "Food packing",
+    "loc": "Dhaka warehouse",
+    "when": "Sat, 9:00",
+    "skill": "Cooking"
+  },
+  {
+    "id": "a2",
+    "name": "Boat rescue support",
+    "loc": "Sylhet",
+    "when": "Daily",
+    "skill": "Boat handling"
+  },
+  {
+    "id": "a3",
+    "name": "Medical camp assistant",
+    "loc": "Patuakhali",
+    "when": "Sun-Tue",
+    "skill": "First aid"
+  },
+  {
+    "id": "a4",
+    "name": "Relief truck driver",
+    "loc": "Dhaka to Sunamganj",
+    "when": "Fri, 6:00",
+    "skill": "Driving"
+  },
+  {
+    "id": "a5",
+    "name": "Trauma counselling desk",
+    "loc": "Kurigram",
+    "when": "Weekends",
+    "skill": "Counselling"
+  },
+  {
+    "id": "a6",
+    "name": "Water purification team",
+    "loc": "Netrokona",
+    "when": "Mon-Wed",
+    "skill": "First aid"
+  },
+  {
+    "id": "a7",
+    "name": "Community kitchen",
+    "loc": "Barguna",
+    "when": "Daily",
+    "skill": "Cooking"
+  },
+  {
+    "id": "a8",
+    "name": "Supply sorting",
+    "loc": "Chattogram port",
+    "when": "Sat-Sun",
+    "skill": "Driving"
+  }
+]

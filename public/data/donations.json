@@ -1,0 +1,26 @@
+[
+  {
+    "ref": "TX-7001",
+    "campaign": "Flood shelter kits",
+    "amount": 5000,
+    "method": "bKash"
+  },
+  {
+    "ref": "TX-7002",
+    "campaign": "Clean drinking water",
+    "amount": 1500,
+    "method": "Nagad"
+  },
+  {
+    "ref": "TX-7003",
+    "campaign": "Dry food packets",
+    "amount": 10000,
+    "method": "Card"
+  },
+  {
+    "ref": "TX-7004",
+    "campaign": "Cyclone medical camps",
+    "amount": 2500,
+    "method": "bKash"
+  }
+]

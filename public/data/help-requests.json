@@ -1,0 +1,58 @@
+[
+  {
+    "id": "HR-2001",
+    "needs": "Water, Medical",
+    "loc": "Companiganj, Sylhet",
+    "urg": "Urgent",
+    "st": 0
+  },
+  {
+    "id": "HR-2002",
+    "needs": "Rescue",
+    "loc": "Amtali, Barguna",
+    "urg": "Life-threatening",
+    "st": 1
+  },
+  {
+    "id": "HR-2003",
+    "needs": "Food, Shelter",
+    "loc": "Sunamganj Sadar",
+    "urg": "Urgent",
+    "st": 2
+  },
+  {
+    "id": "HR-2004",
+    "needs": "Food",
+    "loc": "Kurigram Char area",
+    "urg": "Normal",
+    "st": 0
+  },
+  {
+    "id": "HR-2005",
+    "needs": "Shelter, Water",
+    "loc": "Korail slum, Dhaka",
+    "urg": "Normal",
+    "st": 3
+  },
+  {
+    "id": "HR-2006",
+    "needs": "Medical",
+    "loc": "Kaptai, Rangamati",
+    "urg": "Urgent",
+    "st": 1
+  },
+  {
+    "id": "HR-2007",
+    "needs": "Food, Water, Shelter",
+    "loc": "Durgapur, Netrokona",
+    "urg": "Normal",
+    "st": 0
+  },
+  {
+    "id": "HR-2008",
+    "needs": "Rescue, Medical",
+    "loc": "Patuakhali coast",
+    "urg": "Life-threatening",
+    "st": 2
+  }
+]

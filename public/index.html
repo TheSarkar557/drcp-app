@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>DRCP – Disaster Relief Coordination Platform</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <div class="bar">
+      <div class="brand" data-go="home">
+        <i></i>
+        DRCP
+      </div>
+      <nav id="nav">
+      </nav>
+      <span class="who" id="who">Guest</span>
+    </div>
+  </header>
+  <main>
+    <!-- HOME -->
+    <section class="view" id="view-home">
+      <div class="hero">
+        <div class="card">
+          <h1>Report it. Get help. Help others.</h1>
+          <p class="lead">One place to report a disaster, ask for food, water, shelter or rescue, volunteer your time, and donate to verified relief campaigns.</p>
+          <div class="row">
+            <button class="btn sig" data-go="report">Report a disaster</button>
+            <button class="btn ghost" data-go="donate">Donate</button>
+            <button class="btn ghost" data-go="volunteer">Volunteer</button>
+          </div>
+        </div>
+        <div class="sos">
+          <h3>Need help right now?</h3>
+          <span style="color:#cfdbe5;font-size:14px">Send a help request. A coordinator reviews it and updates you.</span>
+          <button class="btn sig" data-go="help">Request emergency help</button>
+        </div>
+      </div>
+      <div class="grid g3" id="stats">
+      </div>
+      <h2 style="margin-top:22px">Latest alerts</h2>
+      <div id="homeAlerts">
+      </div>
+    </section>
+    <!-- AUTH -->
+    <section class="view" id="view-auth">
+      <h1>Account</h1>
+      <p class="lead">Create an account or log in to track your reports and requests.</p>
+      <div class="card" style="max-width:440px">
+        <div class="tabs">
+          <button class="btn sm" id="tabLogin">Log in</button>
+          <button class="btn sm ghost" id="tabRegister">Register</button>
+        </div>
+        <form id="authForm" novalidate>
+          <div id="registerFields" hidden>
+            <label for="authName">Full name</label>
+            <input id="authName" autocomplete="name">
+            <label for="authRole">I am a</label>
+            <select id="authRole"><option>Affected person</option><option>Volunteer</option><option>Donor</option><option>Relief coordinator</option><option>Administrator</option></select>
+          </div>
+          <label for="authEmail">Email</label>
+          <input id="authEmail" type="email" autocomplete="email">
+          <label for="authPassword">Password</label>
+          <input id="authPassword" type="password" autocomplete="current-password">
+          <div class="row" style="margin-top:14px">
+            <button class="btn" id="authSubmit">Log in</button>
+            <button class="btn ghost" type="button" id="logout">Log out</button>
+          </div>
+          <div id="authMsg">
+          </div>
+        </form>
+        <p class="note">Prototype: any email and a 6+ character password works. Choose Administrator or Relief coordinator to unlock the admin dashboard.</p>
+      </div>
+    </section>
+    <!-- REPORT -->
+    <section class="view" id="view-report">
+      <h1>Report a disaster</h1>
+      <p class="lead">Tell us what happened and where. A coordinator will verify the report.</p>
+      <div class="card" style="max-width:620px">
+        <form id="reportForm" novalidate>
+          <label for="reportType">Disaster type</label>
+          <select id="reportType"><option value="">Select type</option><option>Flood</option><option>Cyclone</option><option>Earthquake</option><option>Fire</option><option>Landslide</option><option>Other</option></select>
+          <label for="reportLocation">Location</label>
+          <input id="reportLocation" placeholder="Village / area, district">
+          <label for="reportSeverity">Severity</label>
+          <select id="reportSeverity"><option>Low</option><option selected>Medium</option><option>High</option><option>Critical</option></select>
+          <label for="reportDescription">What is happening?</label>
+          <textarea id="reportDescription" placeholder="People affected, damage, access to roads…"></textarea>
+          <label for="reportImage">Photo (optional)</label>
+          <input id="reportImage" type="file" accept="image/*">
+          <div class="row" style="margin-top:14px">
+            <button class="btn">Submit report</button>
+          </div>
+          <div id="reportMsg">
+          </div>
+        </form>
+      </div>
+    </section>
+    <!-- HELP -->
+    <section class="view" id="view-help">
+      <h1>Request emergency help</h1>
+      <p class="lead">Select everything you need. Rescue requests are shown to coordinators first.</p>
+      <div class="card" style="max-width:620px">
+        <form id="helpForm" novalidate>
+          <label>What do you need?</label>
+          <div class="chips">
+            <label><input type="checkbox" value="Food">Food</label>
+            <label><input type="checkbox" value="Water">Water</label>
+            <label><input type="checkbox" value="Shelter">Shelter</label>
+            <label><input type="checkbox" value="Medical">Medical</label>
+            <label><input type="checkbox" value="Rescue">Rescue</label>
+          </div>
+          <label for="helpLocation">Your location</label>
+          <input id="helpLocation" placeholder="Where can we find you?">
+          <label for="helpUrgency">Urgency</label>
+          <select id="helpUrgency"><option>Normal</option><option>Urgent</option><option>Life-threatening</option></select>
+          <label for="helpPeople">People needing help</label>
+          <input id="helpPeople" type="number" min="1" value="1">
+          <div class="row" style="margin-top:14px">
+            <button class="btn sig">Send request</button>
+          </div>
+          <div id="helpMsg">
+          </div>
+        </form>
+      </div>
+    </section>
+    <!-- VOLUNTEER -->
+    <section class="view" id="view-volunteer">
+      <h1>Volunteer</h1>
+      <p class="lead">Share your skills and pick an activity to join.</p>
+      <div class="grid g2">
+        <div class="card">
+          <h3>Your profile</h3>
+          <form id="volunteerForm" novalidate>
+            <label>Skills</label>
+            <div class="chips">
+              <label><input type="checkbox" value="First aid">First aid</label>
+              <label><input type="checkbox" value="Driving">Driving</label>
+              <label><input type="checkbox" value="Cooking">Cooking</label>
+              <label><input type="checkbox" value="Boat handling">Boat handling</label>
+              <label><input type="checkbox" value="Counselling">Counselling</label>
+            </div>
+            <label for="volunteerAvailability">Availability</label>
+            <select id="volunteerAvailability"><option>Weekdays</option><option>Weekends</option><option>Any day</option></select>
+            <div class="row" style="margin-top:14px">
+              <button class="btn">Save profile</button>
+            </div>
+            <div id="volunteerMsg">
+            </div>
+          </form>
+        </div>
+        <div>
+          <h3 style="margin-bottom:8px">Open relief activities</h3>
+          <div id="activities" class="grid">
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- DONATE -->
+    <section class="view" id="view-donate">
+      <h1>Donate</h1>
+      <p class="lead">Every donation is recorded with a transaction reference.</p>
+      <div id="campaigns" class="grid g2">
+      </div>
+      <h2 style="margin-top:22px">Your donations</h2>
+      <div class="card table-wrap">
+        <table class="table">
+          <thead>
+            <tr>
+              <th>Reference</th>
+              <th>Campaign</th>
+              <th>Amount</th>
+              <th>Method</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+          <tbody id="donationRows">
+            <tr>
+              <td colspan="5" class="muted">No donations yet. Pick a campaign above.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+    <!-- TRACK -->
+    <section class="view" id="view-track">
+      <h1>Relief tracking</h1>
+      <p class="lead">Check the status of your reports and requests by reference number.</p>
+      <div class="row" style="margin-bottom:14px;max-width:460px">
+        <input id="trackRef" placeholder="e.g. DR-1001" style="flex:1">
+        <button class="btn" id="trackSearch">Search</button>
+      </div>
+      <div id="trackList" class="grid g2">
+      </div>
+    </section>
+    <!-- ALERTS -->
+    <section class="view" id="view-alerts">
+      <h1>Alerts and notifications</h1>
+      <p class="lead">Official warnings and platform updates.</p>
+      <div id="alertList">
+      </div>
+    </section>
+    <!-- ADMIN -->
+    <section class="view" id="view-admin">
+      <h1>Administrator dashboard</h1>
+      <p class="lead">Review reports, update status, and publish alerts.</p>
+      <div class="grid g4" id="adminStats" style="margin-bottom:16px">
+      </div>
+      <div class="card table-wrap">
+        <h3>Disaster reports</h3>
+        <table class="table">
+          <thead>
+            <tr>
+              <th>Ref</th>
+              <th>Type</th>
+              <th>Location</th>
+              <th>Severity</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+          <tbody id="adminReports">
+          </tbody>
+        </table>
+      </div>
+      <div class="card table-wrap" style="margin-top:14px">
+        <h3>Help requests</h3>
+        <table class="table">
+          <thead>
+            <tr>
+              <th>Ref</th>
+              <th>Needs</th>
+              <th>Location</th>
+              <th>Urgency</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+          <tbody id="adminHelps">
+          </tbody>
+        </table>
+      </div>
+      <div class="card table-wrap" style="margin-top:14px">
+        <h3>Users</h3>
+        <table class="table">
+          <thead>
+            <tr>
+              <th>Name</th>
+              <th>Role</th>
+              <th>Status</th>
+              <th>Action</th>
+            </tr>
+          </thead>
+          <tbody id="adminUsers">
+          </tbody>
+        </table>
+      </div>
+      <div class="card" style="margin-top:14px">
+        <h3>Publish an alert</h3>
+        <div class="row">
+          <input id="alertText" placeholder="Alert message" style="flex:1;min-width:220px">
+          <input id="alertArea" placeholder="Affected area" style="max-width:200px">
+          <button class="btn" id="alertPublish">Publish</button>
+        </div>
+      </div>
+    </section>
+    <p class="note">Prototype for the DRCP SRS v1.0. Data is stored in a MySQL database.</p>
+  </main>
+  <div id="toast" role="status">
+  </div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

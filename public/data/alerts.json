@@ -1,0 +1,38 @@
+[
+  {
+    "text": "Cyclone warning: signal 6 for coastal districts",
+    "area": "Patuakhali, Barguna",
+    "time": "Today 08:30",
+    "urgent": true
+  },
+  {
+    "text": "River levels rising above danger mark",
+    "area": "Sylhet, Sunamganj",
+    "time": "Yesterday 17:10",
+    "urgent": true
+  },
+  {
+    "text": "Relief distribution points open at 10:00",
+    "area": "Sylhet Sadar",
+    "time": "Yesterday 09:00",
+    "urgent": false
+  },
+  {
+    "text": "Landslide risk after heavy rain",
+    "area": "Bandarban, Rangamati",
+    "time": "Yesterday 06:45",
+    "urgent": true
+  },
+  {
+    "text": "Medical camp schedule updated",
+    "area": "Patuakhali",
+    "time": "2 days ago",
+    "urgent": false
+  },
+  {
+    "text": "Volunteer briefing this Saturday at 9:00",
+    "area": "Dhaka",
+    "time": "3 days ago",
+    "urgent": false
+  }
+]

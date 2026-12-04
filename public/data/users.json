@@ -1,0 +1,52 @@
+[
+  {
+    "name": "Nusrat Jahan",
+    "role": "Volunteer",
+    "active": true
+  },
+  {
+    "name": "Rafiq Ahmed",
+    "role": "Donor",
+    "active": true
+  },
+  {
+    "name": "Tania Akter",
+    "role": "Relief coordinator",
+    "active": true
+  },
+  {
+    "name": "Mahmud Hasan",
+    "role": "Administrator",
+    "active": true
+  },
+  {
+    "name": "Sadia Islam",
+    "role": "Affected person",
+    "active": true
+  },
+  {
+    "name": "Imran Hossain",
+    "role": "Volunteer",
+    "active": true
+  },
+  {
+    "name": "Farhana Yasmin",
+    "role": "Donor",
+    "active": true
+  },
+  {
+    "name": "Kamal Uddin",
+    "role": "Affected person",
+    "active": false
+  },
+  {
+    "name": "Shirin Sultana",
+    "role": "Relief coordinator",
+    "active": true
+  },
+  {
+    "name": "Arif Chowdhury",
+    "role": "Volunteer",
+    "active": true
+  }
+]

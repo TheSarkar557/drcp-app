@@ -1,0 +1,72 @@
+[
+  {
+    "id": "DR-1001",
+    "type": "Flood",
+    "loc": "Sylhet Sadar",
+    "sev": "High",
+    "st": 1
+  },
+  {
+    "id": "DR-1002",
+    "type": "Cyclone",
+    "loc": "Patuakhali coast",
+    "sev": "Critical",
+    "st": 2
+  },
+  {
+    "id": "DR-1003",
+    "type": "Landslide",
+    "loc": "Bandarban Sadar",
+    "sev": "Medium",
+    "st": 0
+  },
+  {
+    "id": "DR-1004",
+    "type": "Flood",
+    "loc": "Sunamganj Sadar",
+    "sev": "High",
+    "st": 2
+  },
+  {
+    "id": "DR-1005",
+    "type": "Fire",
+    "loc": "Korail slum, Dhaka",
+    "sev": "High",
+    "st": 3
+  },
+  {
+    "id": "DR-1006",
+    "type": "Flood",
+    "loc": "Kurigram Char area",
+    "sev": "Critical",
+    "st": 1
+  },
+  {
+    "id": "DR-1007",
+    "type": "Cyclone",
+    "loc": "Barguna Amtali",
+    "sev": "High",
+    "st": 0
+  },
+  {
+    "id": "DR-1008",
+    "type": "Landslide",
+    "loc": "Rangamati Kaptai",
+    "sev": "Medium",
+    "st": 1
+  },
+  {
+    "id": "DR-1009",
+    "type": "Earthquake",
+    "loc": "Chattogram Pahartali",
+    "sev": "Low",
+    "st": 3
+  },
+  {
+    "id": "DR-1010",
+    "type": "Flood",
+    "loc": "Netrokona Durgapur",
+    "sev": "Medium",
+    "st": 0
+  }
+]

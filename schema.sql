@@ -1,0 +1,72 @@
+DROP TABLE IF EXISTS user_activities;
+DROP TABLE IF EXISTS activities;
+DROP TABLE IF EXISTS alerts;
+DROP TABLE IF EXISTS campaigns;
+DROP TABLE IF EXISTS donations;
+DROP TABLE IF EXISTS help_requests;
+DROP TABLE IF EXISTS reports;
+DROP TABLE IF EXISTS users;
+
+CREATE TABLE users (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  name VARCHAR(100) NOT NULL,
+  email VARCHAR(150) NULL UNIQUE,
+  password_hash VARCHAR(255) NULL,
+  role VARCHAR(50) NOT NULL,
+  skills VARCHAR(255) NULL,
+  active TINYINT(1) NOT NULL DEFAULT 1
+);
+
+CREATE TABLE reports (
+  id VARCHAR(20) PRIMARY KEY,
+  type VARCHAR(50) NOT NULL,
+  loc VARCHAR(150) NOT NULL,
+  sev VARCHAR(20) NOT NULL,
+  description TEXT NULL,
+  st TINYINT NOT NULL DEFAULT 0
+);
+
+CREATE TABLE help_requests (
+  id VARCHAR(20) PRIMARY KEY,
+  needs VARCHAR(255) NOT NULL,
+  loc VARCHAR(150) NOT NULL,
+  urg VARCHAR(30) NOT NULL,
+  st TINYINT NOT NULL DEFAULT 0
+);
+
+CREATE TABLE campaigns (
+  id VARCHAR(20) PRIMARY KEY,
+  name VARCHAR(150) NOT NULL,
+  goal INT NOT NULL,
+  raised INT NOT NULL DEFAULT 0,
+  description TEXT
+);
+
+CREATE TABLE donations (
+  ref VARCHAR(20) PRIMARY KEY,
+  campaign VARCHAR(150) NOT NULL,
+  amount INT NOT NULL,
+  method VARCHAR(30) NOT NULL
+);
+
+CREATE TABLE alerts (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  text VARCHAR(255) NOT NULL,
+  area VARCHAR(150) NOT NULL,
+  time_label VARCHAR(50) NOT NULL,
+  urgent TINYINT(1) NOT NULL DEFAULT 0
+);
+
+CREATE TABLE activities (
+  id VARCHAR(20) PRIMARY KEY,
+  name VARCHAR(150) NOT NULL,
+  loc VARCHAR(150) NOT NULL,
+  when_text VARCHAR(50) NOT NULL,
+  skill VARCHAR(50) NOT NULL
+);
+
+CREATE TABLE user_activities (
+  user_id INT NOT NULL,
+  activity_id VARCHAR(20) NOT NULL,
+  PRIMARY KEY (user_id, activity_id)
+);
